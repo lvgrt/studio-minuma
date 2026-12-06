@@ -101,6 +101,17 @@
     margin-bottom: 10px;
   }
   .entry p { font-size: 16px; }
+  .entry.featured {
+    border: 1px solid var(--accent);
+    padding: 30px 26px;
+  }
+  .next-label {
+    font-size: 12.5px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
 
   /* Links */
   a {
@@ -186,15 +197,22 @@
 
   <section id="events">
     <h2>Events</h2>
+    <div class="entry featured">
+      <p class="next-label">Next Event — 20 Dec 2026</p>
+      <h3>music for TOBANYOKU — Sound Reset — Yellow Lagoon</h3>
+      <p class="meta">20 Dec 2026, 16:00–18:00 (doors 15:30) · <span class="jp">還元堂</span> (Kita-Kōnosu) · ¥2,500</p>
+      <figure class="photo">
+        <img src="tobanyoku-flyer.png" alt="music for TOBANYOKU — Yellow Lagoon, event flyer">
+      </figure>
+      <p>Reservation via <a href="https://peatix.com/event/5300006">Peatix</a></p>
+      <figure class="photo" style="margin-top: 28px;">
+        <img src="tobanyoku-notice.png" alt="イベントのおしらせ — 陶板浴に入りながらアンビエント音楽を聴くイベントを開催します">
+      </figure>
+    </div>
     <div class="entry">
       <h3>Sound Reset</h3>
       <p class="jp">音とすごす、3つの時間。</p>
       <p>Three ambient event series — music 4 meditation / urban lullaby / music for TOBANYOKU.</p>
-    </div>
-    <div class="entry">
-      <h3>music for TOBANYOKU — Sound Reset — Yellow Lagoon</h3>
-      <p class="meta">20 Dec 2026, 16:00–18:00 · <span class="jp">還元堂</span> (Kōnosu)</p>
-      <p>Reservation via <a href="https://peatix.com/event/5300006">Peatix</a></p>
     </div>
   </section>
 
