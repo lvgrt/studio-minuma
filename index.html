@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STUDIO MINUMA</title>
+<meta name="description" content="STUDIO MINUMA — the sound project of Nukumori Eugene. Generative modular synth, field recording, ambient, based in Minuma, Saitama, Japan.">
+<style>
+  :root {
+    --bg: #faf9f7;
+    --text: #1a1a1a;
+    --muted: #6f6f6f;
+    --line: #d9d7d2;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", serif;
+    font-size: 17px;
+    line-height: 1.9;
+    letter-spacing: 0.02em;
+  }
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* Header */
+  header {
+    padding: 96px 0 72px;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 34px;
+    font-weight: normal;
+    letter-spacing: 0.34em;
+    text-indent: 0.34em;
+  }
+  header .tagline {
+    margin-top: 28px;
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.12em;
+    line-height: 2.1;
+  }
+
+  /* Sections */
+  section {
+    padding: 56px 0;
+    border-top: 1px solid var(--line);
+  }
+  section h2 {
+    font-size: 13px;
+    font-weight: normal;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 32px;
+  }
+  section p { margin-bottom: 1.4em; }
+  section p:last-child { margin-bottom: 0; }
+  .jp { font-size: 15px; }
+
+  /* Route */
+  .route {
+    margin-top: 8px;
+    font-size: 15px;
+    line-height: 2.2;
+    color: var(--text);
+  }
+  .route .arrow { color: var(--muted); padding: 0 0.35em; }
+
+  /* Release / event entries */
+  .entry { margin-bottom: 40px; }
+  .entry:last-child { margin-bottom: 0; }
+  .entry h3 {
+    font-size: 19px;
+    font-weight: normal;
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+  }
+  .entry .meta {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .entry p { font-size: 16px; }
+
+  /* Links */
+  a {
+    color: var(--text);
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+    transition: border-color 0.2s ease;
+  }
+  a:hover { border-bottom-color: var(--text); }
+  ul.links { list-style: none; }
+  ul.links li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 16px;
+  }
+  ul.links li:first-child { padding-top: 0; }
+  ul.links li .label {
+    display: inline-block;
+    min-width: 130px;
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  /* Footer */
+  footer {
+    padding: 56px 0 72px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+  }
+
+  @media (max-width: 560px) {
+    header { padding: 64px 0 48px; }
+    header h1 { font-size: 26px; }
+    section { padding: 44px 0; }
+    ul.links li .label { display: block; min-width: 0; margin-bottom: 2px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>STUDIO MINUMA</h1>
+    <p class="tagline">city edge / numa / generative modular synth / live / dj / ambient / new age / drone / field recording</p>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>Minuma is the sound project of Nukumori Eugene, based in Minuma, Saitama, Japan.</p>
+    <p>He studied architecture, lived and worked in Hong Kong for 15 years as an architectural designer, then returned to Japan. Collecting sounds along the Shiba River at sunrise and sunset became the album <em>Time Space Existence</em>.</p>
+  </section>
+
+  <section id="project">
+    <h2>Project</h2>
+    <p>Listening to the water — research into how watersides and cities around the world shape each other.</p>
+    <p>A journey west, following the water:</p>
+    <p class="route">Minuma<span class="arrow">→</span>Bessho Numa<span class="arrow">→</span>Arakawa<span class="arrow">→</span>Edo / Tokyo<span class="arrow">→</span>Hong Kong<span class="arrow">→</span>Tainan<span class="arrow">→</span>Hanoi<span class="arrow">→</span>Colombo<span class="arrow">→</span>Muscat</p>
+  </section>
+
+  <section id="release">
+    <h2>Release</h2>
+    <div class="entry">
+      <h3>Time Space Existence</h3>
+      <p><a href="https://lontanoseries.bandcamp.com/album/time-space-existence">Bandcamp</a> &nbsp;·&nbsp; <a href="https://tobirarecords.com/el/products/minuma-time-space-existence-cd">Tobira Records</a></p>
+    </div>
+  </section>
+
+  <section id="events">
+    <h2>Events</h2>
+    <div class="entry">
+      <h3>Sound Reset</h3>
+      <p class="jp">音とすごす、3つの時間。</p>
+      <p>Three ambient event series — music 4 meditation / urban lullaby / music for TOBANYOKU.</p>
+    </div>
+    <div class="entry">
+      <h3>music for TOBANYOKU — Sound Reset — Yellow Lagoon</h3>
+      <p class="meta">20 Dec 2026, 16:00–18:00 · <span class="jp">還元堂</span> (Kōnosu)</p>
+      <p>Reservation via <a href="https://peatix.com/event/5300006">Peatix</a></p>
+    </div>
+  </section>
+
+  <section id="links">
+    <h2>Links</h2>
+    <ul class="links">
+      <li><span class="label">Instagram</span><a href="https://www.instagram.com/studio.minuma/">@studio.minuma</a></li>
+      <li><span class="label">Booking</span><a href="https://www.instagram.com/nukumori_eugene/">@nukumori_eugene</a> (Instagram)</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>STUDIO MINUMA — Minuma, Saitama, Japan</p>
+  </footer>
+
+</div>
+</body>
+</html>
